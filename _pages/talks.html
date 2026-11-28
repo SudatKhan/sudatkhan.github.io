@@ -1,16 +1,39 @@
 ---
-layout: archive
-title: "Talks and presentations"
+layout: single
+title: "Talks & Presentations"
 permalink: /talks/
 author_profile: true
 ---
+{% include base_path %}
 
-{% if site.talkmap_link == true %}
+<p>Seminars, conference talks, and posters, newest first. Slides are linked where available.</p>
 
-<p style="text-decoration:underline;"><a href="/talkmap.html">See a map of all the places I've given a talk!</a></p>
-
-{% endif %}
-
-{% for post in site.talks reversed %}
-  {% include archive-single-talk.html %}
+{% assign talks = site.talks | sort: "date" | reverse %}
+{% assign by_year = talks | group_by_exp: "t", "t.date | date: '%Y'" %}
+{% for year in by_year %}
+<h2 class="cx-year">{{ year.name }}</h2>
+<ul class="cx-talks">
+  {% for talk in year.items %}
+  <li class="cx-talk reveal">
+    <div class="cx-talk__date">{{ talk.date | date: "%b" }}</div>
+    <div>
+      {% if talk.type == "Poster" %}
+        <span class="cx-badge cx-badge--cool">{{ talk.type }}</span>
+      {% else %}
+        <span class="cx-badge">{{ talk.type }}</span>
+      {% endif %}
+      <p class="cx-talk__title">{{ talk.title }}</p>
+      <p class="cx-talk__venue">{{ talk.venue }}{% if talk.location %} &middot; {{ talk.location }}{% endif %}</p>
+    </div>
+    <div class="cx-talk__links">
+      {% if talk.slidesurl and talk.slidesurl != "" %}
+        {% if talk.slidesurl contains "://" %}{% assign slides = talk.slidesurl %}{% else %}{% assign slides = talk.slidesurl | prepend: base_path %}{% endif %}
+        <a class="cx-btn" href="{{ slides }}"><i class="fas fa-file-pdf" aria-hidden="true"></i> {% if talk.type == "Poster" %}Poster{% else %}Slides{% endif %}</a>
+      {% else %}
+        <span class="cx-badge cx-badge--muted">{% if talk.type == "Poster" %}Poster{% else %}Slides{% endif %} coming soon</span>
+      {% endif %}
+    </div>
+  </li>
+  {% endfor %}
+</ul>
 {% endfor %}

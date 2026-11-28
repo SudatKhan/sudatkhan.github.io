@@ -1,0 +1,20 @@
+{% comment %}Publication card. Expects `pub` to be a document from site.publications.{% endcomment %}
+{% assign pub = include.pub %}
+<article class="cx-pub reveal">
+  <div class="cx-pub__meta">
+    {% if pub.status %}<span class="cx-badge">{{ pub.status }}</span>{% endif %}
+    {% if pub.role %}<span class="cx-badge cx-badge--cool">{{ pub.role }}</span>{% endif %}
+  </div>
+  <h3 class="cx-pub__title">{{ pub.title }}</h3>
+  {% if pub.authors %}<p class="cx-pub__authors">{{ pub.authors | replace: "Sudat Khan", "<strong>Sudat Khan</strong>" }}</p>{% endif %}
+  {% if pub.summary and include.summary != false %}<p class="cx-pub__summary">{{ pub.summary }}</p>{% endif %}
+  {% assign has_links = false %}
+  {% if pub.paperurl and pub.paperurl != "" %}{% assign has_links = true %}{% endif %}
+  {% if pub.doi and pub.doi != "" %}{% assign has_links = true %}{% endif %}
+  {% if has_links %}
+  <div class="cx-btns">
+    {% if pub.paperurl and pub.paperurl != "" %}<a class="cx-btn" href="{{ pub.paperurl }}"><i class="fas fa-file-lines" aria-hidden="true"></i> Paper</a>{% endif %}
+    {% if pub.doi and pub.doi != "" %}<a class="cx-btn" href="{{ pub.doi }}"><i class="fas fa-link" aria-hidden="true"></i> DOI</a>{% endif %}
+  </div>
+  {% endif %}
+</article>

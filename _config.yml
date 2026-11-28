@@ -9,7 +9,7 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Sudat's Homepage"
+title                    : "Sudat Khan"
 title_separator          : "-"
 name                     : &name "Sudat Khan"
 description              : &description "Sudat Khan — astrophysics Ph.D. student at UNLV working on planet formation, circumplanetary disks, and radiation hydrodynamics."   # Update this with a general description of your site, this is the default if not overridden by a page
@@ -17,6 +17,11 @@ url                      : https://sudatkhan.github.io # The base hostname & pro
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "SudatKhan/sudatkhan.github.io"
+
+# CV PDF. To update your CV, replace the file in /files/ and keep this path in sync.
+# Spaces and parentheses are URL-encoded here; the file on disk is "Sudat_Khan_CV (6).pdf".
+cv_pdf                   : "/files/Sudat_Khan_CV%20(6).pdf"
+cv_pdf_name              : "Sudat_Khan_CV (6).pdf"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
@@ -233,11 +238,9 @@ kramdown:
 # These settings control the types of collections used by the template
 collections:
   publications:
-    output: true
-    permalink: /:collection/:path/
+    output: false
   talks:
-    output: true
-    permalink: /:collection/:path/
+    output: false
 
 
 # These settings control how pages and collections are included in the site

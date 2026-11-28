@@ -13,22 +13,45 @@ push to `master`.
 
 | What | Where |
 |---|---|
-| Homepage / bio | `_pages/about.md` |
-| Research page | `_pages/research.md` |
-| CV | `_pages/cv.md` |
+| Homepage / bio | `_pages/about.html` |
+| Homepage news items | `_data/news.yml` |
+| Research page | `_pages/research.html` |
+| CV page | `_pages/cv.html` (PDF lives in `files/`, path set by `cv_pdf` in `_config.yml`) |
 | Publications | `_publications/*.md` (one file per paper) |
 | Talks & posters | `_talks/*.md` (one file per talk) |
 | Sidebar, site title, social links | `_config.yml` |
 | Top navigation bar | `_data/navigation.yml` |
 | Images | `images/` |
-| PDFs (papers, slides, CV) | `files/` |
+| PDFs (CV) | `files/` |
+| Talk slides | `files/slides/` |
+| Disk animations | `assets/js/disk-scenes.js` |
+| Site colours, fonts, layout | `_sass/layout/_cosmic.scss` |
 
 ## Adding a publication or talk
 
-Copy the existing example file in `_publications/` or `_talks/`, rename it to
-`YYYY-MM-DD-short-slug.md`, and update the front matter. The `permalink` must
-match the filename. Publications and talks appear automatically on their list
-pages and in the CV — no need to add them in two places.
+Copy an existing file in `_publications/` or `_talks/`, rename it to
+`YYYY-MM-DD-short-slug.md`, and update the front matter. Publications and talks
+appear automatically on their list pages, and talks are grouped by year.
+
+## Adding slides to a talk
+
+1. Put the PDF in `files/slides/`, e.g. `files/slides/2026-06-01-dda57.pdf`.
+2. Open the matching file in `_talks/` and set
+   `slidesurl: "/files/slides/2026-06-01-dda57.pdf"`.
+3. Push. The "Slides coming soon" label turns into a Slides button.
+
+`slidesurl` can also be a full link (Google Drive, Zenodo, etc.).
+
+## Updating the CV
+
+Replace `files/Sudat_Khan_CV (6).pdf`. If the new file has a different name,
+update `cv_pdf` (URL-encoded, spaces become `%20`) and `cv_pdf_name` in
+`_config.yml`.
+
+## Adding a paper link
+
+When a paper goes on arXiv or is published, set `paperurl` and/or `doi` in its
+file in `_publications/`. Buttons appear automatically.
 
 ## Editing locally
 

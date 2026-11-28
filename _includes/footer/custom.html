@@ -1,6 +1,6 @@
+{% include base_path %}
 <!-- start custom footer snippets -->
 
-<a href="/sitemap/">Sitemap</a>
 
 <!-- Support for MatJax -->
 <script defer src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
@@ -12,5 +12,8 @@
     mermaid.initialize({startOnLoad:true, theme:'default'});
     await mermaid.run({querySelector:'code.language-mermaid'});
 </script>
+
+<!-- Protoplanetary disk animations and scroll reveal -->
+<script defer src="{{ base_path }}/assets/js/disk-scenes.js"></script>
 
 <!-- end custom footer snippets -->

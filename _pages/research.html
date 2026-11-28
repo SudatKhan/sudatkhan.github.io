@@ -1,0 +1,124 @@
+---
+layout: single
+title: "Research"
+permalink: /research/
+author_profile: true
+---
+{% include base_path %}
+
+<p class="cx-lead">Planets form inside <strong>protoplanetary disks</strong>, the rotating disks of gas and dust that surround young stars. I use 3D hydrodynamic and radiation-hydrodynamic simulations to study how forming planets and their disks shape one another: how giant planets gather their gas, how the small disks around those planets form, and how planets carve, stir, and drift through the disks they are born in.</p>
+
+<div class="cx-grid">
+  <a class="cx-card" href="#circumplanetary-disks">
+    <div class="cx-kicker">Theme 1</div>
+    <h3>Circumplanetary disks</h3>
+    <p>Disk formation and gas accretion around young giant planets.</p>
+  </a>
+  <a class="cx-card" href="#planet-disk-interactions">
+    <div class="cx-kicker">Theme 2</div>
+    <h3>Planet&ndash;disk interactions</h3>
+    <p>Gap opening and Type II migration of multiple giant planets.</p>
+  </a>
+  <a class="cx-card" href="#disk-vortices">
+    <div class="cx-kicker">Theme 3</div>
+    <h3>Vortices &amp; substructures</h3>
+    <p>Vortex evolution driven by the dusty Rossby wave instability.</p>
+  </a>
+  <a class="cx-card" href="#planetary-mergers">
+    <div class="cx-kicker">Theme 4</div>
+    <h3>Planetary mergers</h3>
+    <p>Hydrodynamics of planet collisions and their ejecta.</p>
+  </a>
+</div>
+
+<section class="cx-theme reveal" id="circumplanetary-disks">
+  <figure class="cx-theme__media">
+    <canvas class="disk-scene" data-scene="cpd" data-interactive role="img"
+      aria-label="Animation of gas falling onto a young planet from above and below and settling into a circumplanetary disk"></canvas>
+    <figcaption>Gas falls onto a young giant planet from high latitudes, settles into a circumplanetary disk, and flows back out near the midplane.</figcaption>
+  </figure>
+  <div class="cx-theme__body">
+    <div class="cx-kicker">Theme 1 &middot; Current focus</div>
+    <h2>Circumplanetary disks &amp; giant planet growth</h2>
+    <p>Once a young planet grows massive enough, it starts to pull in gas from its surroundings faster and faster. This phase is called <em>runaway accretion</em>. Much of that gas does not fall straight onto the planet. It first settles into a <strong>circumplanetary disk</strong>, a miniature disk that feeds the planet and is thought to be where moons like Jupiter's Galilean satellites are born.</p>
+    <p>My lead-author project asks when and how such a disk forms when the gas around the planet cannot cool efficiently. In this <em>adiabatic limit</em>, heat released by accretion stays trapped near the planet. Pressure then competes with rotation, so it is not obvious that a disk forms at all. I study this with 3D hydrodynamic simulations together with Avery Bailey and Prof. Zhaohuan Zhu.</p>
+    <p>I am also a co-author on a study that follows a giant planet through runaway accretion from start to finish, tracking when runaway begins, how hot and fast-spinning the planet is, and whether its disk stays stable.</p>
+    <div class="cx-related">
+      <strong>Related work</strong>
+      <ul>
+        <li>Khan, Bailey &amp; Zhu, <em>Circumplanetary Disk Formation in the Adiabatic Limit</em> (in preparation)</li>
+        <li>Zhu, Bailey &amp; Khan, <em>Giant planet runaway from start to finish: delayed onset, hot start, rapid spin and an unstable disk</em> (in review)</li>
+        <li>Talks at the Flatiron Institute (2026), the 57th DDA Meeting (2026), and Star and Planet Formation in the Southwest (2025)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="cx-theme reveal" id="planet-disk-interactions">
+  <figure class="cx-theme__media">
+    <canvas class="disk-scene" data-scene="pair" role="img"
+      aria-label="Animation of two giant planets orbiting inside a shared gap in a protoplanetary disk"></canvas>
+    <figcaption>Two giant planets near a 2:1 period ratio clear a common gap in their disk and launch spiral wakes.</figcaption>
+  </figure>
+  <div class="cx-theme__body">
+    <div class="cx-kicker">Theme 2</div>
+    <h2>Planet&ndash;disk interactions &amp; migration</h2>
+    <p>A massive planet pushes gas away from its orbit and opens a <strong>gap</strong> in the disk. The disk pushes back, so the planet slowly drifts inward or outward over time. This is called <em>Type II migration</em>, and it helps set where giant planets end up.</p>
+    <p>Systems with more than one giant planet are more complicated. Neighbouring planets can share a common gap, lock into orbital resonances, and migrate together. At the Flatiron Institute's Center for Computational Astrophysics, I worked with Dr. Wenrui Xu on Type II migration with multiple embedded planets. I have since extended this to the migration of massive planet pairs in locally isothermal disks.</p>
+    <div class="cx-related">
+      <strong>Related work</strong>
+      <ul>
+        <li><em>Migrational Dynamics of Massive Planet Pairs in Locally Isothermal Protoplanetary Disks</em>, 56th DDA Meeting (2025)</li>
+        <li><em>Type II Migration due to Multiple Embedded Planets in Protoplanetary Disks</em>, presented at AAS 244, ERES IX, and APS DFD (2024)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="cx-theme reveal" id="disk-vortices">
+  <figure class="cx-theme__media">
+    <canvas class="disk-scene" data-scene="vortex" role="img"
+      aria-label="Animation of a crescent-shaped vortex trapping dust inside a bright ring of a protoplanetary disk"></canvas>
+    <figcaption>An anticyclonic vortex in a disk ring gathers dust into a bright crescent as it orbits the star.</figcaption>
+  </figure>
+  <div class="cx-theme__body">
+    <div class="cx-kicker">Theme 3</div>
+    <h2>Vortices &amp; disk substructures</h2>
+    <p>High-resolution images of protoplanetary disks reveal rings, gaps, and bright crescent-shaped features. Many crescents are thought to be <strong>vortices</strong>: long-lived, swirling regions of gas that trap dust grains.</p>
+    <p>During my 2025 XCP Computational Physics summer internship at Los Alamos National Laboratory, I worked with Dr. Hui Li and Dr. Shengtai Li on how vortices evolve when they are driven by the <em>dusty Rossby wave instability</em>, a version of the Rossby wave instability that includes the drag between dust and gas.</p>
+    <div class="cx-related">
+      <strong>Related work</strong>
+      <ul>
+        <li><em>Understanding Vortex Evolution due to Dusty Rossby Wave Instability</em>, LANL Center for Theoretical Astrophysics (2025)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="cx-theme reveal" id="planetary-mergers">
+  <figure class="cx-theme__media">
+    <canvas class="disk-scene" data-scene="merger" role="img"
+      aria-label="Animation of two planets spiralling together, merging, and throwing off a cloud of debris"></canvas>
+    <figcaption>Two planets spiral together and merge. Some debris escapes, and some falls back onto the hot merger remnant.</figcaption>
+  </figure>
+  <div class="cx-theme__body">
+    <div class="cx-kicker">Theme 4</div>
+    <h2>Planetary mergers &amp; dynamics</h2>
+    <p>Planetary systems are not always stable. Gravitational nudges between planets can push them onto crossing orbits, and some of those encounters end in collisions.</p>
+    <p>As an undergraduate at Stony Brook University, I worked with Prof. Philip J. Armitage on hydrodynamic simulations of planetary mergers. My senior thesis, <em>Understanding the Hydrodynamics of Planetary Mergers and Resultant Merger Ejecta</em>, looked at what happens when two planets merge and what becomes of the material thrown out in the impact. I remain interested in N-body simulations and the long-term stability of planetary systems.</p>
+  </div>
+</section>
+
+<h2 id="methods">Codes &amp; methods</h2>
+<p>I work with grid-based and particle-based hydrodynamics codes and N-body integrators, and I run my simulations on high-performance computing clusters.</p>
+<ul class="cx-chips cx-chips--accent" aria-label="Astrophysical codes">
+  <li>Athena++</li>
+  <li>AthenaK</li>
+  <li>PHANTOM</li>
+  <li>REBOUND</li>
+</ul>
+<ul class="cx-chips" aria-label="Programming languages">
+  <li>Python 3</li>
+  <li>C++11/17/23</li>
+  <li>Fortran 90/2008</li>
+</ul>

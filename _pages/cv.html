@@ -1,0 +1,65 @@
+---
+layout: single
+title: "CV"
+permalink: /cv/
+author_profile: true
+redirect_from:
+  - /resume
+---
+{% include base_path %}
+
+<div class="cx-btns">
+  <a class="cx-btn cx-btn--solid" href="{{ base_path }}{{ site.cv_pdf }}" download="{{ site.cv_pdf_name }}"><i class="fas fa-download" aria-hidden="true"></i> Download {{ site.cv_pdf_name }}</a>
+  <a class="cx-btn" href="{{ base_path }}{{ site.cv_pdf }}" target="_blank" rel="noopener"><i class="fas fa-up-right-from-square" aria-hidden="true"></i> Open in new tab</a>
+</div>
+
+<div class="cx-cv-viewer">
+  <object data="{{ base_path }}{{ site.cv_pdf }}#view=FitH" type="application/pdf" aria-label="Sudat Khan CV">
+    <div class="cx-cv-fallback">
+      <p>Your browser can't display the PDF here.</p>
+      <a class="cx-btn cx-btn--solid" href="{{ base_path }}{{ site.cv_pdf }}"><i class="fas fa-file-pdf" aria-hidden="true"></i> Open {{ site.cv_pdf_name }}</a>
+    </div>
+  </object>
+</div>
+
+<h2>At a glance</h2>
+
+<h3>Education</h3>
+<ul class="cx-cv-list">
+  <li><span><strong>Ph.D. Astronomy</strong>, University of Nevada, Las Vegas</span><span class="cx-cv-when">2024 &ndash; present</span><span class="cx-cv-sub">Advisor: Prof. Zhaohuan Zhu</span></li>
+  <li><span><strong>B.Sc. Physics &amp; Astronomy</strong>, Stony Brook University</span><span class="cx-cv-when">2020 &ndash; 2024</span><span class="cx-cv-sub">Advisor: Prof. Philip J. Armitage. Thesis: <em>Understanding the Hydrodynamics of Planetary Mergers and Resultant Merger Ejecta</em></span></li>
+</ul>
+
+<h3>Research experience</h3>
+<ul class="cx-cv-list">
+  <li><span><strong>Star &amp; Planet Formation Group</strong>, UNLV</span><span class="cx-cv-when">Aug 2024 &ndash; present</span><span class="cx-cv-sub">Ph.D. Student Researcher. Advisor: Prof. Zhaohuan Zhu</span></li>
+  <li><span><strong>XCP Computational Physics Student Summer Internship</strong>, Los Alamos National Laboratory</span><span class="cx-cv-when">Jun &ndash; Aug 2025</span><span class="cx-cv-sub">Ph.D. Student Researcher. Advisors: Dr. Hui Li, Dr. Shengtai Li</span></li>
+  <li><span><strong>Center for Computational Astrophysics</strong>, Flatiron Institute</span><span class="cx-cv-when">May 2023 &ndash; Aug 2024</span><span class="cx-cv-sub">Guest Researcher. Advisor: Dr. Wenrui Xu</span></li>
+  <li><span><strong>Undergraduate Research Experience &amp; Creative Activities</strong>, Stony Brook University</span><span class="cx-cv-when">May &ndash; Aug 2022</span><span class="cx-cv-sub">Undergraduate Student Researcher. Advisor: Prof. Philip Armitage</span></li>
+  <li><span><strong>Senior Research in Astronomy</strong>, Stony Brook University</span><span class="cx-cv-when">Jan 2022 &ndash; May 2024</span><span class="cx-cv-sub">Undergraduate Student Researcher. Advisor: Prof. Philip Armitage</span></li>
+</ul>
+
+<h3>Awards &amp; fellowships</h3>
+<ul class="cx-cv-list">
+  <li><span><strong>Nevada NASA Space Grant Consortium Graduate Fellowship</strong> ($20,000)</span><span class="cx-cv-when">2026 &ndash; 2027</span></li>
+  <li><span><strong>XCP Computational Physics Student Award</strong>, LANL</span><span class="cx-cv-when">Jun 2025</span></li>
+  <li><span><strong>Dean's List</strong>, Stony Brook University</span><span class="cx-cv-when">2020 &ndash; 2024</span></li>
+</ul>
+
+<h3>Workshops</h3>
+<ul class="cx-cv-list">
+  <li><span><strong>AthenaK Summer School</strong>, The Pennsylvania State University</span><span class="cx-cv-when">Jul 2026</span></li>
+</ul>
+
+<h3>Teaching</h3>
+<ul class="cx-cv-list">
+  <li><span>Graduate Teaching Assistant, UNLV: PHYS 151L and PHYS 152L, Physics for Non-Majors Labs</span><span class="cx-cv-when">Fall 2025</span></li>
+  <li><span>Graduate Teaching Assistant, UNLV: PHYS 181L and PHYS 182L, Physics for Scientists and Engineers Labs</span><span class="cx-cv-when">Fall 2024</span></li>
+</ul>
+
+<h3>Technical skills</h3>
+<ul class="cx-chips" aria-label="Skills">
+  <li>Python 3</li><li>Fortran 90/2008</li><li>C++11/17/23</li><li>REBOUND</li><li>PHANTOM</li><li>Athena++</li><li>AthenaK</li>
+</ul>
+
+<p class="cx-muted" style="font-size: 0.85em;">Publications and talks are listed on their own pages: <a href="{{ base_path }}/publications/">Publications</a> &middot; <a href="{{ base_path }}/talks/">Talks</a>.</p>

@@ -1,0 +1,84 @@
+---
+permalink: /
+author_profile: true
+redirect_from:
+  - /about/
+  - /about.html
+---
+{% include base_path %}
+
+<div class="hero">
+  <canvas class="disk-scene" data-scene="disk" data-interactive role="img"
+    aria-label="Animated protoplanetary disk with two young planets carving gaps and launching spiral wakes"></canvas>
+  <div class="hero__text">
+    <p class="hero__kicker">Planet formation &middot; Disk dynamics &middot; Radiation hydrodynamics</p>
+    <h1 class="hero__title">Hi there, I'm Sudat <span class="hero__pronouns">(he/they)</span></h1>
+    <p class="hero__lead">I build simulations of how giant planets grow inside the disks of gas and dust where they are born.</p>
+  </div>
+  <span class="hero__hint" aria-hidden="true">Move your cursor to tilt the disk</span>
+</div>
+
+<section class="reveal">
+<p class="cx-lead">I'm an astrophysics Ph.D. student at the <strong>University of Nevada, Las Vegas</strong>, where I'm part of the <a href="https://unlv-spfg.github.io">Star &amp; Planet Formation Group</a> and work with Prof. Zhaohuan Zhu. I focus on computational astrophysical fluid dynamics and radiation hydrodynamics, planet formation, circumplanetary disks, and protoplanetary disks and planet&ndash;disk interactions. I'm also interested in N-body simulations and planetary dynamics.</p>
+
+<p>Born and raised in NYC, I received my B.Sc. in Physics and Astronomy from Stony Brook University in 2024. While there, I worked with Prof. Philip J. Armitage on hydrodynamic simulations of planetary mergers, and with Dr. Wenrui Xu at the Flatiron Institute's Center for Computational Astrophysics on planet&ndash;disk interactions. That work cemented my interest in computational astrophysics and planets. In summer 2025, I was a computational physics intern at Los Alamos National Laboratory, studying vortices in dusty disks with Dr. Hui Li and Dr. Shengtai Li.</p>
+
+<ul class="cx-chips cx-chips--accent" aria-label="Research interests">
+  <li>Protoplanetary disks</li>
+  <li>Circumplanetary disks</li>
+  <li>Planet formation</li>
+  <li>Planet&ndash;disk interactions</li>
+  <li>Disk substructures</li>
+  <li>Fluid instabilities &amp; MHD</li>
+  <li>Radiation hydrodynamics</li>
+  <li>Planetary dynamics</li>
+</ul>
+
+<div class="cx-btns">
+  <a class="cx-btn cx-btn--solid" href="{{ base_path }}/research/"><i class="fas fa-satellite" aria-hidden="true"></i> My research</a>
+  <a class="cx-btn" href="{{ base_path }}{{ site.cv_pdf }}"><i class="fas fa-file-pdf" aria-hidden="true"></i> CV (PDF)</a>
+  <a class="cx-btn" href="{{ site.author.googlescholar }}"><i class="ai ai-google-scholar" aria-hidden="true"></i> Google Scholar</a>
+  <a class="cx-btn" href="{{ site.author.orcid }}"><i class="ai ai-orcid" aria-hidden="true"></i> ORCID</a>
+</div>
+</section>
+
+<h2>Research at a glance</h2>
+<div class="cx-grid">
+  <a class="cx-card reveal" href="{{ base_path }}/research/#circumplanetary-disks">
+    <div class="cx-kicker">Current focus</div>
+    <h3>Circumplanetary disks</h3>
+    <p>How the small disks around growing giant planets form, and how they feed the planet.</p>
+  </a>
+  <a class="cx-card reveal" href="{{ base_path }}/research/#planet-disk-interactions">
+    <div class="cx-kicker">Planet&ndash;disk interactions</div>
+    <h3>Migrating planet pairs</h3>
+    <p>How multiple gap-opening planets share a disk and drift through it together.</p>
+  </a>
+  <a class="cx-card reveal" href="{{ base_path }}/research/#disk-vortices">
+    <div class="cx-kicker">Disk substructures</div>
+    <h3>Dusty vortices</h3>
+    <p>How vortices born from the dusty Rossby wave instability grow and evolve.</p>
+  </a>
+  <a class="cx-card reveal" href="{{ base_path }}/research/#planetary-mergers">
+    <div class="cx-kicker">Planetary dynamics</div>
+    <h3>Planetary mergers</h3>
+    <p>What happens when planets collide, and where the ejected material goes.</p>
+  </a>
+</div>
+
+<h2>News</h2>
+<ul class="cx-timeline">
+{% for item in site.data.news limit: 6 %}
+  <li class="reveal"><time>{{ item.date }}</time>{{ item.text | markdownify | remove: "<p>" | remove: "</p>" }}</li>
+{% endfor %}
+</ul>
+
+<h2>Publications</h2>
+{% assign pubs = site.publications | sort: "date" | reverse %}
+{% for pub in pubs limit: 3 %}
+  {% include cx-pub.html pub=pub summary=false %}
+{% endfor %}
+<p><a href="{{ base_path }}/publications/">All publications &rarr;</a></p>
+
+<h2>Contact</h2>
+<p class="reveal">The best way to reach me is by email at <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>. I'm always happy to talk about disks, planets, and simulations.</p>
