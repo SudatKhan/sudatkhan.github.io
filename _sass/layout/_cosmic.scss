@@ -119,37 +119,23 @@ html[data-theme="dark"] .page__content a:not(.btn):not(.cx-btn):not(.cx-card) {
   border-bottom: 1px solid var(--global-border-color);
 }
 
-/* little orbiting planet next to the site name */
 .masthead__menu-item--lg a {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.55em;
   font-weight: 600;
   letter-spacing: -0.01em;
-}
-
-.masthead__menu-item--lg a::before {
-  content: "";
-  flex: none;
-  width: 18px;
-  height: 18px;
-  border-radius: 50%;
-  border: 1px solid color-mix(in srgb, var(--cx-accent) 55%, transparent);
-  background:
-    radial-gradient(circle at 50% 50%, var(--cx-accent) 0 3px, transparent 3.5px),
-    radial-gradient(circle at 50% 0%, var(--cx-accent-2) 0 2.5px, transparent 3px);
-  animation: cx-orbit 6s linear infinite;
-}
-
-@keyframes cx-orbit {
-  to { transform: rotate(360deg); }
 }
 
 /* ---------- Sidebar ---------- */
 
 .author__avatar img {
-  border: 3px solid var(--global-bg-color);
-  box-shadow: 0 0 0 2px color-mix(in srgb, var(--cx-accent) 60%, transparent), 0 0 30px color-mix(in srgb, var(--cx-accent) 25%, transparent);
+  width: 175px;
+  max-width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+  padding: 0;
+  border: none;
+  box-shadow: none;
 }
 
 /* ---------- Hero ---------- */
@@ -687,7 +673,6 @@ a.cx-card:hover {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .masthead__menu-item--lg a::before { animation: none; }
   .js-reveal .reveal { opacity: 1; transform: none; transition: none; }
   .cx-card, .cx-btn { transition: none; }
 }

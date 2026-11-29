@@ -28,7 +28,7 @@ cv_pdf_name              : "Sudat_Khan_CV (6).pdf"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "IMG_0751.jpeg"
+  avatar           : "profile.jpg"
   name             : "Sudat Khan"
   pronouns         : #
   bio              : "Star and Planet Formation Group @ UNLV"
@@ -146,7 +146,7 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 : "IMG_0751.jpeg" # Social media default site image (path is relative to /images/)
+og_image                 : "profile.jpg" # Social media default site image (path is relative to /images/)
 og_description           :  # Social media default site image description
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
